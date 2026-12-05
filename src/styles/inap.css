@@ -1,27 +1,214 @@
-/* Colores y tipografía del INAP (manual de marca y sistema de diseño).
-   Primario #215AA8, secundario #002350, acento #00B3E6. Contrastes WCAG 2.1 AA. */
+/* Sistema de diseño del INAP aplicado a Starlight.
+   Fuente de los valores: angular/inap/src/styles/theme/inap-theme.css (temas daisyUI «inap» y «dark»)
+   e inap-components.css (anillo de foco). Contrastes WCAG 2.1 AA: texto 4.5:1, bordes y foco 3:1.
+   Este archivo no está en capas: gana sobre los estilos de Starlight. */
+
+/* ── Tipografía y medidas ──────────────────────────────────────────────── */
 :root {
   --sl-font: 'Montserrat Variable', system-ui, sans-serif;
   --sl-content-width: 56rem;
-}
-:root[data-theme='light'],
-[data-theme='light'] ::backdrop {
-  --sl-color-accent-low: #dce8f8;
-  --sl-color-accent: #215aa8;
-  --sl-color-accent-high: #002350;
-}
-:root,
-::backdrop {
-  /* oscuro (predeterminado de Starlight) */
-  --sl-color-accent-low: #0d2a52;
-  --sl-color-accent: #5b9ae8;
-  --sl-color-accent-high: #cfe2fb;
+  --sl-nav-height: 4rem;
+  --inap-radius-box: 0.75rem; /* --radius-box */
+  --inap-radius-field: 0.25rem; /* --radius-field */
+  --inap-radius-pill: 999px;
 }
 
-/* Capturas: borde fino y esquinas suaves para separarlas del fondo. */
+/* ── Colores, modo oscuro (tema «dark» del DS) ─────────────────────────── */
+:root,
+::backdrop {
+  --sl-color-white: #ffffff; /* base-content */
+  --sl-color-gray-1: #f1f4f8;
+  --sl-color-gray-2: #d6dde6;
+  --sl-color-gray-3: #a8bbc9; /* neutral-text */
+  --sl-color-gray-4: #7995a7; /* base-border */
+  --sl-color-gray-5: #2b3440; /* base-2 */
+  --sl-color-gray-6: #1f252f; /* surface-subtle */
+  --sl-color-gray-7: #222833; /* surface-muted */
+  --sl-color-black: #191e26; /* base-100 */
+
+  --sl-color-accent-low: #10233f; /* brand-surface */
+  --sl-color-accent: #8ebbfd; /* primary-text */
+  --sl-color-accent-high: #e0edfe; /* primary-100 */
+  --sl-color-text-accent: var(--sl-color-accent);
+  --sl-color-text-invert: #002350;
+  --sl-color-bg-nav: var(--sl-color-black);
+  --sl-color-bg-sidebar: var(--sl-color-black);
+  --sl-color-bg-inline-code: var(--sl-color-gray-5);
+  --sl-color-hairline: #ffffff17; /* base-200 */
+  --sl-color-hairline-light: #ffffff29;
+
+  /* Notas (asides): note = primario, tip = info, caution = advertencia, danger = error. */
+  --sl-color-blue-low: #10233f;
+  --sl-color-blue: #8ebbfd;
+  --sl-color-blue-high: #e0edfe;
+  --sl-color-purple-low: #133e3a;
+  --sl-color-purple: #65cac7;
+  --sl-color-purple-high: #d2f0f4;
+  --sl-color-green-low: #15411c;
+  --sl-color-green: #78cb8f;
+  --sl-color-green-high: #def0e4;
+  --sl-color-orange-low: #3a2c0a;
+  --sl-color-orange: #dbb84b;
+  --sl-color-orange-high: #f7e7b3;
+  --sl-color-red-low: #3d1513;
+  --sl-color-red: #eca79e;
+  --sl-color-red-high: #fbdcd8;
+
+  --inap-marca: #215aa8; /* franja superior */
+  --inap-actual-bg: #10233f;
+  --inap-actual-texto: #ffffff;
+}
+
+/* ── Colores, modo claro (tema «inap» del DS) ──────────────────────────── */
+:root[data-theme='light'],
+[data-theme='light'] ::backdrop {
+  --sl-color-white: #161616; /* base-content */
+  --sl-color-gray-1: #161616;
+  --sl-color-gray-2: #2b3440;
+  --sl-color-gray-3: #3d4452; /* neutral-text */
+  --sl-color-gray-4: #5e7587; /* base-border */
+  --sl-color-gray-5: #d5dbe3;
+  --sl-color-gray-6: #f4f6f9; /* surface-subtle */
+  --sl-color-gray-7: #f7f8f8; /* surface-muted */
+  --sl-color-black: #ffffff; /* base-100 */
+
+  --sl-color-accent-low: #e0edfe; /* primary-100 */
+  --sl-color-accent: #215aa8; /* primary */
+  --sl-color-accent-high: #002350; /* secondary */
+  --sl-color-text-accent: var(--sl-color-accent);
+  --sl-color-text-invert: #ffffff;
+  --sl-color-bg-nav: #ffffff;
+  --sl-color-bg-sidebar: #ffffff;
+  --sl-color-bg-inline-code: var(--sl-color-gray-6);
+  --sl-color-hairline: #00000017; /* base-200 */
+  --sl-color-hairline-light: #00000025; /* base-300 */
+
+  --sl-color-blue-low: #f3f6fb;
+  --sl-color-blue: #215aa8;
+  --sl-color-blue-high: #002350;
+  --sl-color-purple-low: #eff6f5;
+  --sl-color-purple: #1b7763;
+  --sl-color-purple-high: #195b4e;
+  --sl-color-green-low: #f2f6f2;
+  --sl-color-green: #1e7c28;
+  --sl-color-green-high: #1c5f22;
+  --sl-color-orange-low: #fdf6e3;
+  --sl-color-orange: #a37d12;
+  --sl-color-orange-high: #62410c; /* warning-text */
+  --sl-color-red-low: #fbeeed;
+  --sl-color-red: #bd3934;
+  --sl-color-red-high: #8f2a26;
+
+  --inap-marca: #002350; /* brand-surface */
+  --inap-actual-bg: #e0edfe;
+  --inap-actual-texto: #002350;
+}
+
+/* ── Foco: anillo de 2 px del color primario, separado 2 px (como el DS) ── */
+:focus-visible {
+  outline: 2px solid var(--sl-color-accent);
+  outline-offset: 2px;
+}
+
+/* ── Cabecera: franja de marca arriba, como la barra de utilidad del sitio ── */
+/* Starlight tiene <header class="header"> con un <div class="header"> dentro: solo el exterior. */
+header.header {
+  box-shadow: inset 0 0.25rem 0 var(--inap-marca);
+  padding-top: calc(var(--sl-nav-pad-y) + 0.125rem);
+  border-bottom-color: var(--sl-color-hairline-light);
+}
+.site-title {
+  color: var(--sl-color-accent-high);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+:root:not([data-theme='light']) .site-title {
+  color: var(--sl-color-white);
+}
+/* Buscador en forma de píldora, como el campo de la cabecera del sitio. */
+site-search button[data-open-modal] {
+  border: 1px solid var(--sl-color-gray-4);
+  border-radius: var(--inap-radius-pill);
+  background: var(--sl-color-black);
+  padding-inline: 1rem 0.5rem;
+}
+site-search button[data-open-modal]:hover {
+  border-color: var(--sl-color-accent);
+}
+site-search kbd {
+  border-radius: var(--inap-radius-pill);
+}
+site-search dialog {
+  border-radius: var(--inap-radius-box);
+}
+
+/* ── Menú lateral ──────────────────────────────────────────────────────── */
+.sidebar-pane {
+  border-inline-end: 1px solid var(--sl-color-hairline-light);
+}
+.sidebar-content a {
+  border-radius: var(--inap-radius-field);
+}
+.sidebar-content a[aria-current='page'],
+.sidebar-content a[aria-current='page']:hover,
+.sidebar-content a[aria-current='page']:focus {
+  background: var(--inap-actual-bg);
+  color: var(--inap-actual-texto);
+  box-shadow: inset 3px 0 0 var(--sl-color-accent);
+}
+
+/* ── Contenido ─────────────────────────────────────────────────────────── */
+.sl-markdown-content :is(h1, h2, h3, h4),
+.content-panel h1 {
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+.sl-markdown-content a:not(:where(.not-content *)) {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+.sl-markdown-content a:not(:where(.not-content *)):hover {
+  text-decoration-thickness: 2px;
+}
+.sl-markdown-content code:not(:where(.not-content *, pre *)) {
+  border-radius: var(--inap-radius-field);
+  padding: 0.1em 0.35em;
+  color: var(--sl-color-gray-1);
+}
+
+/* Notas: caja redondeada con borde, como los avisos del DS. */
+.starlight-aside {
+  border: 1px solid var(--sl-color-asides-border);
+  border-inline-start-width: 4px;
+  border-radius: var(--inap-radius-box);
+}
+
+/* Tablas: encabezado sobre superficie suave, bordes finos, esquinas del DS. Se desplazan en celular. */
+.sl-markdown-content table {
+  display: block;
+  overflow-x: auto;
+  border: 1px solid var(--sl-color-hairline-light);
+  border-radius: var(--inap-radius-box);
+  border-collapse: separate;
+  border-spacing: 0;
+}
+.sl-markdown-content :is(th, td) {
+  border-bottom: 1px solid var(--sl-color-hairline-light);
+  padding: 0.6rem 0.9rem;
+}
+.sl-markdown-content tr:last-child td {
+  border-bottom: 0;
+}
+.sl-markdown-content th {
+  background: var(--sl-color-gray-6);
+  color: var(--sl-color-white);
+  font-weight: 600;
+}
+
+/* Capturas: borde fino y esquinas del DS; el pie (*…*) debajo, en gris. */
 .sl-markdown-content img {
-  border: 1px solid var(--sl-color-gray-5);
-  border-radius: 0.5rem;
+  border: 1px solid var(--sl-color-hairline-light);
+  border-radius: var(--inap-radius-box);
   box-shadow: 0 1px 3px rgb(0 0 0 / 0.08);
 }
 .sl-markdown-content p:has(> img) + p > em:only-child {
@@ -31,8 +218,18 @@
   color: var(--sl-color-gray-3);
 }
 
-/* Tablas del manual: que no se corten en celular. */
-.sl-markdown-content table {
-  display: block;
-  overflow-x: auto;
+/* Anterior / Siguiente: tarjetas como las del DS. */
+.pagination-links a {
+  border-radius: var(--inap-radius-box);
+  border-color: var(--sl-color-hairline-light);
+  box-shadow: none;
+}
+.pagination-links a:hover {
+  border-color: var(--sl-color-accent);
+}
+
+/* Índice «En esta página»: el actual en color primario. */
+starlight-toc a[aria-current='true'] {
+  color: var(--sl-color-accent);
+  font-weight: 600;
 }
