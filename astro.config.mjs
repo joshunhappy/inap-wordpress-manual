@@ -7,7 +7,7 @@ import starlight from '@astrojs/starlight';
 const capitulos = fs.existsSync('./src/capitulos.json') ? JSON.parse(fs.readFileSync('./src/capitulos.json', 'utf8')) : [];
 
 export default defineConfig({
-  site: process.env.SITIO_URL || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : undefined),
+  site: process.env.SITIO_URL || 'https://inap-wordpress-manual.vercel.app',
   trailingSlash: 'always',
   integrations: [
     starlight({
