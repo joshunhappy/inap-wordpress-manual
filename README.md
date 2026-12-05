@@ -1,6 +1,9 @@
 # Manual del sitio INAP (WordPress)
 
 Manual de uso del administrador de WordPress del sitio institucional del INAP, para Comunicación Social, publicado como sitio.
+
+**En línea:** https://inap-wordpress-manual.vercel.app/
+
 Astro + [Starlight](https://starlight.astro.build): menú lateral por partes, buscador (Pagefind), modo oscuro, accesible.
 
 El tema está en otro repositorio: `inap-wordpress-site`. Este manual describe la versión del tema guardada en `tema.json`.
