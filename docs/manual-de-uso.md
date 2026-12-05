@@ -108,6 +108,8 @@ Cada parte tiene un número (por ejemplo **2.3**) para encontrarla rápido y par
 
 Entra a la dirección del sitio seguida de `/wp-admin` (por ejemplo `https://inap.gob.gt/web/wp-admin`) con tu usuario y contraseña. Si no tienes usuario, pídelo a quien administra el servidor.
 
+Este manual también está en línea, con buscador y capturas de cada pantalla: [inap-wordpress-manual.vercel.app](https://inap-wordpress-manual.vercel.app/).
+
 ### 1.2 Qué se edita y dónde
 
 | Quiero cambiar… | Voy a… | Parte |
