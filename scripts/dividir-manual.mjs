@@ -105,12 +105,28 @@ function notas(md) {
   return out.join('\n');
 }
 
+// ── 5. Tablas → <div class="tabla"> (se desplaza en celular; la tabla ocupa todo el ancho) ──
+function tablas(md) {
+  const out = [];
+  const ls = md.split('\n');
+  for (let i = 0; i < ls.length; i++) {
+    const m = ls[i].match(/^(\s*)\|/);
+    if (!m) { out.push(ls[i]); continue; }
+    const sangria = m[1];
+    out.push(`${sangria}<div class="tabla" tabindex="0" role="region" aria-label="Tabla">`, '');
+    while (i < ls.length && /^\s*\|/.test(ls[i])) out.push(ls[i++]);
+    i--;
+    out.push('', `${sangria}</div>`);
+  }
+  return out.join('\n');
+}
+
 const limpiar = (ls) => {
   const md = ls.join('\n').replace(/\n---\s*$/g, '').trim();
-  return notas(capturas(enlaces(md)));
+  return tablas(notas(capturas(enlaces(md))));
 };
 
-// ── 5. Escribir ──────────────────────────────────────────────────────────────
+// ── 6. Escribir ──────────────────────────────────────────────────────────────
 fs.rmSync(SALIDA, { recursive: true, force: true });
 fs.mkdirSync(SALIDA, { recursive: true });
 const yaml = (s) => JSON.stringify(s);
