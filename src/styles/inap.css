@@ -183,23 +183,30 @@ site-search dialog {
   border-radius: var(--inap-radius-box);
 }
 
-/* Tablas: encabezado sobre superficie suave, bordes finos, esquinas del DS. Se desplazan en celular. */
-.sl-markdown-content table {
-  display: block;
+/* Tablas: encabezado sobre superficie suave, bordes finos, esquinas del DS.
+   El marco y el desplazamiento horizontal (celular) van en <div class="tabla"> (astro.config.mjs);
+   la tabla ocupa todo el ancho para que las filas lleguen al borde. */
+.sl-markdown-content .tabla {
   overflow-x: auto;
   border: 1px solid var(--sl-color-hairline-light);
   border-radius: var(--inap-radius-box);
-  border-collapse: separate;
-  border-spacing: 0;
 }
-.sl-markdown-content :is(th, td) {
+.sl-markdown-content .tabla table {
+  display: table;
+  width: 100%;
+  margin: 0;
+  border: 0;
+  border-collapse: collapse;
+}
+.sl-markdown-content .tabla :is(th, td) {
+  border: 0;
   border-bottom: 1px solid var(--sl-color-hairline-light);
   padding: 0.6rem 0.9rem;
 }
-.sl-markdown-content tr:last-child td {
+.sl-markdown-content .tabla tr:last-child td {
   border-bottom: 0;
 }
-.sl-markdown-content th {
+.sl-markdown-content .tabla th {
   background: var(--sl-color-gray-6);
   color: var(--sl-color-white);
   font-weight: 600;
