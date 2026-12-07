@@ -68,6 +68,7 @@ Cada parte tiene un número (por ejemplo **2.3**) para encontrarla rápido y par
    - 9.4 [Página de resultados de búsqueda](#94-página-de-resultados-de-búsqueda)
    - 9.5 [Preguntas frecuentes](#95-preguntas-frecuentes)
    - 9.6 [Nuestras delegaciones](#96-nuestras-delegaciones)
+   - 9.7 [Páginas de sección: Institución](#97-páginas-de-sección-institución)
 10. [Buenas prácticas al escribir](#10-buenas-prácticas-al-escribir)
 11. [Problemas frecuentes](#11-problemas-frecuentes)
 12. [Contenido de ejemplo y lo que todavía no está listo](#12-contenido-de-ejemplo-y-lo-que-todavía-no-está-listo)
@@ -102,6 +103,8 @@ Cada parte tiene un número (por ejemplo **2.3**) para encontrarla rápido y par
 | Cambiar los temas o el correo que recibe los mensajes de contacto | [9.3](#93-página-de-contacto-y-mensajes) |
 | Agregar o cambiar una pregunta frecuente | [9.5](#95-preguntas-frecuentes) |
 | Cambiar la dirección, el correo o el teléfono de una delegación | [9.6](#96-nuestras-delegaciones) |
+| Cambiar la misión, la visión o los valores | [9.7](#97-páginas-de-sección-institución) |
+| Cambiar las tarjetas de la página Institución | [9.7](#97-páginas-de-sección-institución) |
 | Borrar el contenido de ejemplo | [12](#12-contenido-de-ejemplo-y-lo-que-todavía-no-está-listo) |
 
 ---
@@ -130,6 +133,7 @@ Este manual también está en línea, con buscador y capturas de cada pantalla: 
 | Los textos de la página Contacto, los temas del formulario y el correo que recibe los mensajes | **Contacto › Página de contacto** | [9.3](#93-página-de-contacto-y-mensajes) |
 | Las preguntas frecuentes y sus grupos | **Preguntas frecuentes** | [9.5](#95-preguntas-frecuentes) |
 | Las delegaciones regionales y los textos de su página | **Contacto › Página de delegaciones** | [9.6](#96-nuestras-delegaciones) |
+| La página Institución: misión, visión, valores y tarjetas | **Secciones › Institución** | [9.7](#97-páginas-de-sección-institución) |
 | Los enlaces de la barra superior, los mega menús, el pie o las redes sociales | **Apariencia › Menús** | [8](#8-menús-barra-mega-menús-pie-y-redes) |
 | El teléfono, correo y dirección del pie; los enlaces a la plataforma de cursos y al Aula virtual; la franja de aviso; las búsquedas populares del buscador | **Ajustes › INAP** | [9](#9-ajustes--inap-contacto-y-enlaces) |
 
@@ -954,6 +958,48 @@ Todo se edita en **Contacto › Página de delegaciones**:
 ![Contacto › Página de delegaciones](capturas/9-6-pagina-de-delegaciones.png)
 *Contacto › Página de delegaciones (parte de arriba).*
 
+### 9.7 Páginas de sección: Institución
+
+Las páginas de sección reúnen todo lo de una sección del menú principal en tarjetas. La primera es **Institución** (`/institucion/`); Formación, Fortalecimiento y Recursos se agregarán con el mismo formato. Llevan a ella «Institución» y «Ver institución» del menú principal, y «Conócenos» del pie; «Quiénes somos» y «Misión y visión» llevan directo a su parte de la página. Nuestras delegaciones ([9.6](#96-nuestras-delegaciones)) cuelga de ella: su breadcrumb es Inicio › Institución › Nuestras delegaciones.
+
+La página tiene, de arriba abajo:
+
+- **Encabezado:** título y descripción.
+- **Tarjeta destacada:** la tarjeta gris junto al título (debajo, en celular), con ícono, título, texto y botón. El botón solo sale si tiene dirección.
+- **Quiénes somos:** Misión, Visión y Valores.
+- **Grupos de tarjetas:** Conócenos, Direcciones sustantivas, y Contacto y empleo. Cada tarjeta tiene ícono, título, texto, una línea de abajo y dirección. Si un grupo tiene 3 tarjetas salen 3 por fila; si no, 2 por fila. En celular salen una debajo de otra, sin el ícono.
+
+Todo se edita en **Secciones › Institución**.
+
+| Sección | Qué se edita |
+| --- | --- |
+| **Encabezado** | Título y descripción. |
+| **Tarjeta destacada** | **Mostrar**, ícono, título, texto, texto del botón y **Dirección del botón**. |
+| **Quiénes somos** | **Mostrar**, título, misión, visión, título de los valores y **Valores**. |
+| **Grupo 1 a 3** | Título del grupo, texto bajo el título y hasta 4 tarjetas. |
+
+**Valores:** uno por renglón, con su descripción después de una barra vertical:
+
+```
+Eficiencia | Usamos los recursos de forma efectiva para dar un servicio de calidad.
+Innovación | Introducimos cambios que responden a las necesidades de nuestros usuarios.
+```
+
+**Tarjetas:**
+
+- **Con dirección**, toda la tarjeta es un enlace y lleva una flecha. **Sin dirección**, la tarjeta sale sin enlace y sin flecha: así quedan las de páginas que aún no existen (Autoridades, Directorio, Trabaja con nosotros…). Cuando la página exista, escribe su dirección ([2.9](#29-cómo-escribir-los-enlaces)).
+- **Agregar una tarjeta:** usa la tarjeta libre del grupo: escribe el título, marca **Mostrar** y pulsa **Guardar cambios**.
+- **Quitar una tarjeta:** quita la marca de **Mostrar**. Un grupo sin tarjetas no sale.
+
+![Página Institución del sitio](capturas/9-7-institucion-sitio.png)
+*La página Institución.*
+
+![Secciones › Institución](capturas/9-7-secciones-institucion.png)
+*Secciones › Institución (parte de arriba).*
+
+![Grupo de tarjetas en Secciones › Institución](capturas/9-7-grupo-tarjetas.png)
+*Un grupo: título, texto y los campos de cada tarjeta.*
+
 ---
 
 ## 10. Buenas prácticas al escribir
@@ -1013,6 +1059,7 @@ Al instalar el tema, el sitio trae el contenido de los diseños para que se vea 
 | Fotos de los cursos | **Página de inicio › Cursos destacados** | Mientras no elijas otra, se usa la foto de ejemplo ([2.8](#28-fotos-e-íconos)). |
 | Filas de los 29 numerales | **Transparencia › Numerales** | Fechas inventadas y enlaces vacíos ([5](#5-transparencia-publicar-cada-mes)). |
 | 10 preguntas frecuentes | **Preguntas frecuentes** | Son las del diseño. Revisa cada respuesta con las áreas ([9.5](#95-preguntas-frecuentes)). |
+| Textos y tarjetas de Institución | **Secciones › Institución** | Misión, visión y valores son los de inap.gob.gt; los textos de las tarjetas y sus líneas de abajo («6 documentos», «3 departamentos») son provisionales ([9.7](#97-páginas-de-sección-institución)). |
 | Datos de las delegaciones | **Contacto › Página de delegaciones** | Los de inap.gob.gt; el teléfono de Noroccidente está por confirmar ([9.6](#96-nuestras-delegaciones)). |
 | Temas del formulario de contacto | **Contacto › Página de contacto** | Los 5 temas son provisionales. Confírmalos ([9.3](#93-página-de-contacto-y-mensajes)). |
 
@@ -1022,4 +1069,5 @@ Para seleccionar varias noticias o eventos a la vez: marca sus casillas en la li
 
 - **Multimedia:** la sección aún no existe; su pestaña en Noticias está oculta mientras su dirección esté vacía ([3.7](#37-textos-de-la-página-noticias)).
 - **Páginas de Transparencia presupuestaria y Rendición de cuentas:** aún no están diseñadas. Sus tarjetas llevan a la dirección que se ponga en Textos y ajustes.
-- **Demás secciones del sitio** (Formación, Fortalecimiento, Recursos e Institución): se agregarán al tema más adelante. Mientras tanto, sus enlaces en el inicio y en los menús llevan a `#`, e «Institución» sale sin enlace en el breadcrumb de Nuestras delegaciones.
+- **Demás páginas de sección** (Formación, Fortalecimiento y Recursos): se agregarán al tema más adelante. Mientras tanto, sus enlaces en el inicio y en los menús llevan a `#`.
+- **Páginas que cuelgan de Institución** (Autoridades, Marco legal y organigrama, Salud y seguridad ocupacional, las cuatro direcciones, Directorio, Trabaja con nosotros): aún no existen; sus tarjetas salen sin enlace y sus enlaces en el menú llevan a `#`.
