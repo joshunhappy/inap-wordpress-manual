@@ -66,6 +66,8 @@ Cada parte tiene un número (por ejemplo **2.3**) para encontrarla rápido y par
    - 9.2 [La página «No encontramos esta página» (404)](#92-la-página-no-encontramos-esta-página-404)
    - 9.3 [Página de contacto y mensajes](#93-página-de-contacto-y-mensajes)
    - 9.4 [Página de resultados de búsqueda](#94-página-de-resultados-de-búsqueda)
+   - 9.5 [Preguntas frecuentes](#95-preguntas-frecuentes)
+   - 9.6 [Nuestras delegaciones](#96-nuestras-delegaciones)
 10. [Buenas prácticas al escribir](#10-buenas-prácticas-al-escribir)
 11. [Problemas frecuentes](#11-problemas-frecuentes)
 12. [Contenido de ejemplo y lo que todavía no está listo](#12-contenido-de-ejemplo-y-lo-que-todavía-no-está-listo)
@@ -98,6 +100,8 @@ Cada parte tiene un número (por ejemplo **2.3**) para encontrarla rápido y par
 | Cambiar los textos de la página de resultados de búsqueda | [9.4](#94-página-de-resultados-de-búsqueda) |
 | Leer los mensajes del formulario de contacto | [9.3](#93-página-de-contacto-y-mensajes) |
 | Cambiar los temas o el correo que recibe los mensajes de contacto | [9.3](#93-página-de-contacto-y-mensajes) |
+| Agregar o cambiar una pregunta frecuente | [9.5](#95-preguntas-frecuentes) |
+| Cambiar la dirección, el correo o el teléfono de una delegación | [9.6](#96-nuestras-delegaciones) |
 | Borrar el contenido de ejemplo | [12](#12-contenido-de-ejemplo-y-lo-que-todavía-no-está-listo) |
 
 ---
@@ -124,6 +128,8 @@ Este manual también está en línea, con buscador y capturas de cada pantalla: 
 | Los textos de las páginas de Transparencia, el año, el correo de la Unidad | **Transparencia › Textos y ajustes** | [7](#7-transparencia-textos-y-ajustes) |
 | Los mensajes que llegan por el formulario de contacto | **Contacto › Mensajes** | [9.3](#93-página-de-contacto-y-mensajes) |
 | Los textos de la página Contacto, los temas del formulario y el correo que recibe los mensajes | **Contacto › Página de contacto** | [9.3](#93-página-de-contacto-y-mensajes) |
+| Las preguntas frecuentes y sus grupos | **Preguntas frecuentes** | [9.5](#95-preguntas-frecuentes) |
+| Las delegaciones regionales y los textos de su página | **Contacto › Página de delegaciones** | [9.6](#96-nuestras-delegaciones) |
 | Los enlaces de la barra superior, los mega menús, el pie o las redes sociales | **Apariencia › Menús** | [8](#8-menús-barra-mega-menús-pie-y-redes) |
 | El teléfono, correo y dirección del pie; los enlaces a la plataforma de cursos y al Aula virtual; la franja de aviso; las búsquedas populares del buscador | **Ajustes › INAP** | [9](#9-ajustes--inap-contacto-y-enlaces) |
 
@@ -842,7 +848,7 @@ Los mensajes tienen datos personales: cuando ya los respondiste y no los necesit
 | **Encabezado** | Título, descripción, los dos datos con ✓ («Respuesta por correo», «Sin registrarte») y el **Horario de atención**, que también sale en «Datos de contacto». |
 | **Tarjeta «¿Buscas información pública?»** | Título, texto y botón. Lleva a Transparencia. Se oculta quitando la marca de **Mostrar**. |
 | **Datos de contacto** | Solo el título. El correo, teléfono y dirección salen de **Ajustes › INAP** ([9](#9-ajustes--inap-contacto-y-enlaces)). |
-| **Tarjetas de abajo** | Título, texto, línea de abajo y dirección de cada tarjeta. Una tarjeta sin dirección no sale. |
+| **Tarjetas de abajo** | Título, texto, línea de abajo y dirección de cada tarjeta. Llevan a Preguntas frecuentes ([9.5](#95-preguntas-frecuentes)) y a Nuestras delegaciones ([9.6](#96-nuestras-delegaciones)). Una tarjeta sin dirección no sale. |
 | **Formulario** | Título, texto, **Temas**, **Correo que recibe los mensajes** y el aviso que ve la persona al enviar. |
 
 **Temas:** uno por renglón, en el orden en que salen en la lista «Tema». Para que un tema llegue a otro buzón, escribe el correo después de una barra vertical:
@@ -886,6 +892,67 @@ Sale al pulsar **Buscar** o **Ver todos los resultados** en cualquier buscador d
 
 ![Ajustes › INAP, Página de resultados de búsqueda](capturas/9-4-busqueda-ajustes.png)
 *Ajustes › INAP: Página de resultados de búsqueda.*
+
+### 9.5 Preguntas frecuentes
+
+La página **Preguntas frecuentes** (`/preguntas-frecuentes/`) muestra las preguntas por grupos. Cada pregunta se abre y se cierra al pulsarla; la primera sale abierta. En computadora, a la izquierda sale el índice **En esta página** con un enlace a cada grupo. Arriba a la derecha (al final en celular), la tarjeta **¿No encuentras tu respuesta?** lleva a Contacto. El enlace «Preguntas frecuentes» del pie y la tarjeta de Contacto llevan a ella.
+
+**Agregar una pregunta:**
+
+1. Ve a **Preguntas frecuentes › Agregar pregunta**.
+2. En el título, escribe la pregunta, con sus signos: «¿Cómo me inscribo en un curso?».
+3. En el texto, escribe la respuesta. Corta, en uno o dos párrafos. Puedes poner enlaces con el botón de enlace.
+4. En **Grupo**, elige bajo qué título sale.
+5. En **Orden**, escribe su posición dentro del grupo: la de número más bajo va primero.
+6. Pulsa **Publicar**.
+
+Para cambiar una pregunta, ábrela desde **Todas las preguntas**, cámbiala y pulsa **Actualizar**. Para quitarla, **Mover a la papelera**. Un grupo sin preguntas publicadas no sale.
+
+![Página Preguntas frecuentes del sitio](capturas/9-5-preguntas-sitio.png)
+*La página Preguntas frecuentes.*
+
+![Preguntas frecuentes › Todas las preguntas](capturas/9-5-preguntas-lista.png)
+*La lista, en el orden de la página, con el grupo y el orden de cada pregunta.*
+
+![Editar una pregunta](capturas/9-5-pregunta-editar.png)
+*Una pregunta: título = pregunta, texto = respuesta. En naranja, Grupo y Orden.*
+
+**Grupos y textos:** en **Preguntas frecuentes › Página de preguntas**.
+
+| Sección | Qué se edita |
+| --- | --- |
+| **Encabezado** | Título y descripción. |
+| **Grupos** | Los grupos, uno por renglón, en el orden de la página, y el título del índice («En esta página»). |
+| **Tarjeta «¿No encuentras tu respuesta?»** | Título, texto y botón. Lleva a Contacto. Se oculta quitando la marca de **Mostrar**. |
+
+> Si cambias el nombre de un grupo, abre sus preguntas y vuelve a elegirlo en **Grupo**. Mientras tanto, esas preguntas salen al final, en «Otras preguntas».
+
+![Preguntas frecuentes › Página de preguntas](capturas/9-5-pagina-de-preguntas.png)
+*Preguntas frecuentes › Página de preguntas.*
+
+### 9.6 Nuestras delegaciones
+
+La página **Nuestras delegaciones** (`/institucion/delegaciones/`) muestra una tarjeta por delegación regional, con su dirección, correo y teléfono (el correo y el teléfono se pueden pulsar). Arriba a la derecha (al final en celular), la tarjeta **Sede central** muestra la dirección y el teléfono de **Ajustes › INAP** ([9](#9-ajustes--inap-contacto-y-enlaces)) y lleva a Contacto. El enlace «Nuestras delegaciones» del pie y la tarjeta de Contacto llevan a ella.
+
+Todo se edita en **Contacto › Página de delegaciones**:
+
+| Sección | Qué se edita |
+| --- | --- |
+| **Encabezado** | Título y descripción. Si cambia el número de delegaciones, cambia también la descripción («tres delegaciones…»). |
+| **Tarjeta «Sede central»** | Título y botón. Se oculta quitando la marca de **Mostrar**. |
+| **Delegaciones regionales** | El título de la sección y la etiqueta azul de cada tarjeta («Delegación regional»). |
+| **Delegación 1 a 4** | **Mostrar**, nombre, dirección, correo y teléfono de cada una. Salen en este orden. |
+
+- **Agregar una delegación:** usa **Delegación 4**, que viene libre: escribe el nombre y los datos, marca **Mostrar** y pulsa **Guardar cambios**.
+- **Quitar una delegación:** quita la marca de **Mostrar**. Sus datos quedan guardados por si vuelve.
+- **Un dato vacío** no sale: por ejemplo, Noroccidente no tiene dirección.
+- **El teléfono** se escribe como se lee, por ejemplo `(+502) 7867-5598`. El sitio arma solo el enlace para llamar.
+
+![Página Nuestras delegaciones del sitio](capturas/9-6-delegaciones-sitio.png)
+*La página Nuestras delegaciones.*
+
+![Contacto › Página de delegaciones](capturas/9-6-pagina-de-delegaciones.png)
+*Contacto › Página de delegaciones (parte de arriba).*
 
 ---
 
@@ -945,6 +1012,8 @@ Al instalar el tema, el sitio trae el contenido de los diseños para que se vea 
 | Textos, cursos, servicios y tarjetas del inicio | **Página de inicio** | Son los del diseño. Revisa cada pantalla ([2](#2-página-de-inicio)). |
 | Fotos de los cursos | **Página de inicio › Cursos destacados** | Mientras no elijas otra, se usa la foto de ejemplo ([2.8](#28-fotos-e-íconos)). |
 | Filas de los 29 numerales | **Transparencia › Numerales** | Fechas inventadas y enlaces vacíos ([5](#5-transparencia-publicar-cada-mes)). |
+| 10 preguntas frecuentes | **Preguntas frecuentes** | Son las del diseño. Revisa cada respuesta con las áreas ([9.5](#95-preguntas-frecuentes)). |
+| Datos de las delegaciones | **Contacto › Página de delegaciones** | Los de inap.gob.gt; el teléfono de Noroccidente está por confirmar ([9.6](#96-nuestras-delegaciones)). |
 | Temas del formulario de contacto | **Contacto › Página de contacto** | Los 5 temas son provisionales. Confírmalos ([9.3](#93-página-de-contacto-y-mensajes)). |
 
 Para seleccionar varias noticias o eventos a la vez: marca sus casillas en la lista, elige **Mover a la papelera** en **Acciones en lote** y pulsa **Aplicar**.
@@ -953,4 +1022,4 @@ Para seleccionar varias noticias o eventos a la vez: marca sus casillas en la li
 
 - **Multimedia:** la sección aún no existe; su pestaña en Noticias está oculta mientras su dirección esté vacía ([3.7](#37-textos-de-la-página-noticias)).
 - **Páginas de Transparencia presupuestaria y Rendición de cuentas:** aún no están diseñadas. Sus tarjetas llevan a la dirección que se ponga en Textos y ajustes.
-- **Demás secciones del sitio** (Formación, Fortalecimiento, Recursos, Institución, Preguntas frecuentes y Nuestras delegaciones): se agregarán al tema más adelante. Mientras tanto, sus enlaces en el inicio y en los menús llevan a `#`.
+- **Demás secciones del sitio** (Formación, Fortalecimiento, Recursos e Institución): se agregarán al tema más adelante. Mientras tanto, sus enlaces en el inicio y en los menús llevan a `#`, e «Institución» sale sin enlace en el breadcrumb de Nuestras delegaciones.
