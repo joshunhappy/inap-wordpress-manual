@@ -94,7 +94,7 @@ const admin = (p) => `/wp-admin/${p}`;
 const N8 = numeral(8), N4 = numeral(4), N21 = numeral(21);
 const NOTICIA = primero('post'), EVENTO = primero('inap_evento');
 const CAPTURAS = [
-  { archivo: '1-2-menu-administrador.png', url: admin(''), recorte: { selector: '#adminmenu' }, resaltar: ['#toplevel_page_inap_inicio_portada > a', '#menu-posts > a', '#menu-posts-inap_evento > a', '#menu-posts-inap_numeral > a', '#toplevel_page_inap_seccion_institucion > a', '#menu-posts-inap_pregunta > a', '#menu-posts-inap_mensaje > a'] },
+  { archivo: '1-2-menu-administrador.png', url: admin(''), recorte: { selector: '#adminmenu' }, resaltar: ['#toplevel_page_inap_inicio_portada > a', '#menu-posts > a', '#menu-posts-inap_evento > a', '#menu-posts-inap_numeral > a', '#toplevel_page_inap_seccion_formacion > a', '#menu-posts-inap_pregunta > a', '#menu-posts-inap_mensaje > a'] },
 
   { archivo: '2-1-inicio-sitio.png', url: '/', recorte: 'pantalla' },
   { archivo: '2-2-portada-encabezado.png', url: admin('admin.php?page=inap_inicio_portada'), recorte: { seccion: 'Encabezado' }, ancho: 1100 },
@@ -164,6 +164,9 @@ const CAPTURAS = [
   { archivo: '9-7-institucion-sitio.png', url: '/institucion/', recorte: 'pantalla' },
   { archivo: '9-7-secciones-institucion.png', url: admin('admin.php?page=inap_seccion_institucion'), recorte: { selector: '#wpbody-content .wrap' }, maxAlto: 1100, ancho: 1100 },
   { archivo: '9-7-grupo-tarjetas.png', url: admin('admin.php?page=inap_seccion_institucion'), recorte: { seccion: 'Grupo 3: Contacto y empleo' }, maxAlto: 1100, ancho: 1100 },
+  { archivo: '9-8-formacion-sitio.png', url: '/formacion/', recorte: 'pantalla' },
+  { archivo: '9-8-botones-encabezado.png', url: admin('admin.php?page=inap_seccion_fortalecimiento'), recorte: { seccion: 'Encabezado' }, maxAlto: 1100, ancho: 1100 },
+  { archivo: '9-8-chips.png', url: admin('admin.php?page=inap_seccion_formacion'), recorte: { seccion: 'Grupo 2: Áreas de formación' }, maxAlto: 1100, ancho: 1100 },
 ];
 
 // ── Tomar ────────────────────────────────────────────────────────────────────
