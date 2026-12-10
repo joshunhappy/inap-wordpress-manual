@@ -49,6 +49,7 @@ echo COOKIEHASH, "\\n", wp_generate_auth_cookie($u->ID, $e, 'auth'), "\\n", wp_g
 const [hash, auth, sesion] = wp('eval', preparar).split('\n').slice(-3);
 const id = (tipo) => wp('post', 'list', `--post_type=${tipo}`, '--post_status=any', '--meta_key=_inap_captura', '--field=ID', '--posts_per_page=1');
 // El número del numeral es su menu_order.
+const idEdicion = wp('post', 'list', '--post_type=inap_revista', '--orderby=date', '--order=DESC', '--field=ID', '--posts_per_page=1');
 const idPregunta = wp('post', 'list', '--post_type=inap_pregunta', '--orderby=menu_order', '--order=ASC', '--field=ID', '--posts_per_page=1');
 const numeral = (n) => wp('eval', `foreach (get_posts(['post_type' => 'inap_numeral', 'numberposts' => -1]) as $p) if ((int) $p->menu_order === ${n}) { echo $p->ID; break; }`);
 const primero = (tipo) => wp('post', 'list', `--post_type=${tipo}`, '--post_status=publish', '--field=ID', '--posts_per_page=1');
@@ -94,7 +95,7 @@ const admin = (p) => `/wp-admin/${p}`;
 const N8 = numeral(8), N4 = numeral(4), N21 = numeral(21);
 const NOTICIA = primero('post'), EVENTO = primero('inap_evento');
 const CAPTURAS = [
-  { archivo: '1-2-menu-administrador.png', url: admin(''), recorte: { selector: '#adminmenu' }, resaltar: ['#toplevel_page_inap_inicio_portada > a', '#menu-posts > a', '#menu-posts-inap_evento > a', '#menu-posts-inap_numeral > a', '#toplevel_page_inap_seccion_formacion > a', '#menu-posts-inap_pregunta > a', '#menu-posts-inap_mensaje > a'] },
+  { archivo: '1-2-menu-administrador.png', url: admin(''), recorte: { selector: '#adminmenu' }, resaltar: ['#toplevel_page_inap_inicio_portada > a', '#menu-posts > a', '#menu-posts-inap_evento > a', '#menu-posts-inap_numeral > a', '#toplevel_page_inap_seccion_formacion > a', '#menu-posts-inap_pregunta > a', '#menu-posts-inap_revista > a', '#menu-posts-inap_mensaje > a'] },
 
   { archivo: '2-1-inicio-sitio.png', url: '/', recorte: 'pantalla' },
   { archivo: '2-2-portada-encabezado.png', url: admin('admin.php?page=inap_inicio_portada'), recorte: { seccion: 'Encabezado' }, ancho: 1100 },
@@ -167,6 +168,9 @@ const CAPTURAS = [
   { archivo: '9-8-formacion-sitio.png', url: '/formacion/', recorte: 'pantalla' },
   { archivo: '9-8-botones-encabezado.png', url: admin('admin.php?page=inap_seccion_fortalecimiento'), recorte: { seccion: 'Encabezado' }, maxAlto: 1100, ancho: 1100 },
   { archivo: '9-8-chips.png', url: admin('admin.php?page=inap_seccion_formacion'), recorte: { seccion: 'Grupo 2: Áreas de formación' }, maxAlto: 1100, ancho: 1100 },
+  { archivo: '9-9-recursos-sitio.png', url: '/recursos/', recorte: 'pantalla', vista: { width: 1440, height: 1100 } },
+  { archivo: '9-9-ediciones.png', url: admin('edit.php?post_type=inap_revista'), recorte: 'pantalla', resaltar: ['.column-inap_portada', '.column-inap_edicion'] },
+  { archivo: '9-9-edicion.png', url: admin('post.php?post=' + idEdicion + '&action=edit'), recorte: 'pantalla', resaltar: ['#inap_revista_datos', '#postimagediv'] },
 ];
 
 // ── Tomar ────────────────────────────────────────────────────────────────────
