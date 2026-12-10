@@ -1053,7 +1053,7 @@ Finanzas públicas | https://dirección-de-la-página
 | **Recursos**: botón, tarjeta destacada, bloque de la revista, Biblioteca y Legislación | **Secciones › Recursos** | «Ver todos los recursos» al pie del panel Recursos del menú principal, «Recursos formativos» del pie y la tarjeta «Legislación» del inicio (a `#legislacion`). |
 | **Revista Con Enfoque Público**: edición actual y ediciones anteriores | **Revista** (ediciones) y **Revista › Página de la revista** (textos) | «Revista INAP» del panel Recursos y la tarjeta «Revista INAP» del inicio. |
 
-**Cada edición es una entrada de Revista.** La más reciente, según su fecha de publicación, es la **Edición actual**; las demás salen de la más reciente a la más antigua. Las ediciones no tienen página propia: la tarjeta lleva al **Enlace** de la edición (Issuu o un PDF).
+**Cada edición es una entrada de Revista.** La más reciente, según su fecha de publicación, es la **Edición actual**; las demás salen de la más reciente a la más antigua. Las ediciones no tienen página propia: la tarjeta lleva al **Enlace** de la edición (Issuu o un PDF). Los enlaces a otro sitio (Issuu, CECODINAP) se abren en una pestaña nueva, para que el sitio del INAP siga abierto; los del mismo sitio, como un PDF en **Medios**, se abren en la misma.
 
 **Publicar una edición nueva:**
 
