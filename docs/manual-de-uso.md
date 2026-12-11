@@ -54,6 +54,7 @@ Cada parte tiene un número (por ejemplo **2.3**) para encontrarla rápido y par
    - 6.8 [Al empezar un año nuevo](#68-al-empezar-un-año-nuevo)
 7. [Transparencia: textos y ajustes](#7-transparencia-textos-y-ajustes)
    - 7.1 [Solicitudes de información recibidas](#71-solicitudes-de-información-recibidas)
+   - 7.2 [Transparencia presupuestaria y Rendición de cuentas](#72-transparencia-presupuestaria-y-rendición-de-cuentas)
 8. [Menús: barra, mega menús, pie y redes](#8-menús-barra-mega-menús-pie-y-redes)
    - 8.1 [Los menús](#81-los-menús)
    - 8.2 [Agregar un enlace](#82-agregar-un-enlace)
@@ -95,6 +96,8 @@ Cada parte tiene un número (por ejemplo **2.3**) para encontrarla rápido y par
 | Publicar el mes en Transparencia | [5](#5-transparencia-publicar-cada-mes) |
 | Cambiar el año de Transparencia | [6.8](#68-al-empezar-un-año-nuevo) |
 | Leer las solicitudes de información pública | [7.1](#71-solicitudes-de-información-recibidas) |
+| Publicar un documento en Transparencia presupuestaria | [7.2](#72-transparencia-presupuestaria-y-rendición-de-cuentas) |
+| Publicar el informe anual de Rendición de cuentas | [7.2](#72-transparencia-presupuestaria-y-rendición-de-cuentas) |
 | Agregar un enlace a un menú | [8.2](#82-agregar-un-enlace) |
 | Cambiar el teléfono, el correo o la dirección | [9](#9-ajustes--inap-contacto-y-enlaces) |
 | Poner o quitar la franja amarilla de aviso | [9](#9-ajustes--inap-contacto-y-enlaces) |
@@ -134,6 +137,7 @@ Este manual también está en línea, con buscador y capturas de cada pantalla: 
 | Los textos de la página Eventos y de cada evento | **Eventos › Página de eventos** | [4.6](#46-textos-de-la-página-eventos) |
 | Los meses y documentos de un numeral de Transparencia | **Transparencia › Numerales** | [5](#5-transparencia-publicar-cada-mes), [6](#6-transparencia-numerales-en-detalle) |
 | Los textos de las páginas de Transparencia, el año, el correo de la Unidad | **Transparencia › Textos y ajustes** | [7](#7-transparencia-textos-y-ajustes) |
+| Los documentos de Transparencia presupuestaria y de Rendición de cuentas | **Transparencia › Presupuestaria** y **Transparencia › Rendición de cuentas** | [7.2](#72-transparencia-presupuestaria-y-rendición-de-cuentas) |
 | Los mensajes que llegan por el formulario de contacto | **Contacto › Mensajes** | [9.3](#93-página-de-contacto-y-mensajes) |
 | Los textos de la página Contacto, los temas del formulario y el correo que recibe los mensajes | **Contacto › Página de contacto** | [9.3](#93-página-de-contacto-y-mensajes) |
 | Las preguntas frecuentes y sus grupos | **Preguntas frecuentes** | [9.5](#95-preguntas-frecuentes) |
@@ -645,9 +649,9 @@ En **Transparencia › Textos y ajustes** están todos los textos de las página
 
 | Sección | Campos |
 | --- | --- |
-| **Año y enlaces** | Año que se muestra · Años anteriores · PDF de la Ley de Acceso a la Información Pública · Páginas de Transparencia presupuestaria y de Rendición de cuentas (mientras estén vacías, esas tarjetas no llevan a ningún lado) |
+| **Año y enlaces** | Año que se muestra · Años anteriores (también salen en el selector «Año» de Transparencia presupuestaria) · PDF de la Ley de Acceso a la Información Pública |
 | **Unidad de Información Pública** | Correo (también recibe las solicitudes del formulario, [7.1](#71-solicitudes-de-información-recibidas)), teléfono, dirección y **días hábiles para responder**. Con los días se arman «Respuesta en 10 días hábiles» y «Respuesta en un máximo de 10 días hábiles». |
-| **Inicio de Transparencia** | Título, introducción, los dos primeros datos («Consulta gratuita», «Sin registrarte»), recuadro de la ley, texto y línea inferior de cada tarjeta, introducción del formulario y aviso que ve la persona al enviar (después sale el plazo de respuesta) |
+| **Inicio de Transparencia** | Título, introducción, los dos primeros datos («Consulta gratuita», «Sin registrarte»), recuadro de la ley, texto y línea inferior de cada tarjeta (en Transparencia presupuestaria y Rendición de cuentas la línea inferior se calcula sola, [7.2](#72-transparencia-presupuestaria-y-rendición-de-cuentas)), introducción del formulario y aviso que ve la persona al enviar (después sale el plazo de respuesta) |
 | **Información pública de oficio** | Introducción y texto del recuadro «Solicita información pública» |
 
 Pulsa **Guardar cambios** al final de la página.
@@ -677,6 +681,71 @@ Las solicitudes no se pueden crear ni editar desde el administrador. Cuando ya n
 
 ![Una solicitud abierta](capturas/7-1-solicitud.png)
 *Una solicitud abierta: solo se lee, no se edita.*
+
+### 7.2 Transparencia presupuestaria y Rendición de cuentas
+
+Estas dos páginas publican lo que pide la Ley Orgánica del Presupuesto (Decreto 101-97). A diferencia de los numerales, **los documentos se suben al sitio** (a **Medios**) y la persona los descarga con el botón **Descargar**: no son carpetas de OneDrive.
+
+| Página | Dirección | Se edita en |
+| --- | --- | --- |
+| Transparencia presupuestaria | `/transparencia/presupuestaria/` | **Transparencia › Presupuestaria** |
+| Rendición de cuentas | `/transparencia/rendicion-de-cuentas/` | **Transparencia › Rendición de cuentas** |
+
+![Página Transparencia presupuestaria](capturas/7-2-presupuestaria-sitio.png)
+*La página en el sitio: índice «En esta página», artículos, apartados y sus documentos.*
+
+**Publicar el documento del mes en Transparencia presupuestaria:**
+
+1. Ve a **Transparencia › Presupuestaria** y busca el apartado (por ejemplo «a) Asesorías y consultorías contratadas»).
+2. Si el mes ya tiene una fila **Pendiente**, usa esa fila. Si no, pulsa **Agregar fila arriba** y escribe el título («Diciembre 2026»).
+3. En esa fila, pulsa **Elegir archivo**. Sube el PDF o Excel (o elígelo si ya está en Medios) y pulsa **Usar este archivo**.
+4. El estado cambia solo a **Archivo para descargar** y **Publicado el** se llena con la fecha de hoy. Cámbiala si el documento se publicó otro día.
+5. Pulsa **Guardar cambios** al final de la página.
+
+El formato y el tamaño («PDF · 1.1 MB») salen solos del archivo. El campo **Formato y tamaño** solo hace falta si pegas el enlace de un archivo que no está en Medios.
+
+![Elegir archivo en un apartado](capturas/7-2-elegir-archivo.png)
+*Un apartado de Transparencia presupuestaria: «Agregar fila arriba» y «Elegir archivo».*
+
+![Transparencia › Presupuestaria](capturas/7-2-presupuestaria.png)
+*Transparencia › Presupuestaria: textos de la página y el primer apartado.*
+
+**Campos de cada apartado:**
+
+| Campo | Para qué sirve |
+| --- | --- |
+| **Artículo** | Título grande bajo el que sale el apartado. Los apartados **seguidos** con el mismo artículo salen juntos, y cada artículo forma un enlace del índice «En esta página». |
+| **Apartado** | Título del apartado, con su letra: «c) Indicadores y metas institucionales». |
+| **Cada cuánto se actualiza** | Línea gris bajo el título. También da nombre al botón que muestra las filas antiguas: si dice «cuatrimestral», el botón dice **Cuatrimestres anteriores**; si dice «mes», «mensual» o «30 días», **Meses anteriores**; si no, **Documentos anteriores**. |
+
+Para cambiar el orden usa **Subir** y **Bajar**; para quitar un apartado, **Quitar apartado**. En cada apartado se ven las **2 filas de arriba**; las demás quedan detrás del botón de anteriores.
+
+**Estados de una fila:**
+
+| Estado | Qué ve la persona |
+| --- | --- |
+| **Archivo para descargar** | Botón **Descargar**, con formato, tamaño y fecha de publicación. |
+| **Enlace a Rendición de cuentas** | Botón **Ver informes**, que lleva a la página Rendición de cuentas, con la fecha del último informe. Solo en Transparencia presupuestaria (artículo 4, apartado b). |
+| **Enlace (OneDrive u otro sitio)** | Botón **Abrir**, que abre el enlace en una pestaña nueva. |
+| **Pendiente** | «Aún no se ha publicado.» |
+| **Sin información** | «Sin movimiento en este período.» |
+
+**Publicar el informe anual en Rendición de cuentas:**
+
+1. Ve a **Transparencia › Rendición de cuentas** y pulsa **Agregar año**: el bloque nuevo sale arriba de todo.
+2. Escribe el año del informe en **Año** («2026») y el título de la fila («Informe anual de rendición de cuentas 2026»).
+3. Pulsa **Elegir archivo**, elige el PDF y pulsa **Guardar cambios**.
+
+![Transparencia › Rendición de cuentas](capturas/7-2-rendicion.png)
+*Transparencia › Rendición de cuentas: un bloque por año, el más reciente arriba.*
+
+**Lo que se calcula solo:**
+
+- La línea «4 artículos · 15 apartados · última actualización el…» y «3 informes · último publicado el…» de cada página.
+- La línea inferior de las dos tarjetas del inicio de Transparencia: «Actualizado el…» y «Informes desde 2023».
+- La fecha del último informe en la fila **Enlace a Rendición de cuentas**.
+
+> Los títulos y textos de arriba de cada página (**Línea sobre el título**, **Título** y **Qué publica INAP en esta sección**) se editan en la misma pantalla. El texto de las tarjetas del inicio de Transparencia sigue en **Textos y ajustes** ([7](#7-transparencia-textos-y-ajustes)).
 
 ---
 
@@ -1138,6 +1207,7 @@ Al instalar el tema, el sitio trae el contenido de los diseños para que se vea 
 | Textos, cursos, servicios y tarjetas del inicio | **Página de inicio** | Son los del diseño. Revisa cada pantalla ([2](#2-página-de-inicio)). |
 | Fotos de los cursos | **Página de inicio › Cursos destacados** | Mientras no elijas otra, se usa la foto de ejemplo ([2.8](#28-fotos-e-íconos)). |
 | Filas de los 29 numerales | **Transparencia › Numerales** | Fechas inventadas y enlaces vacíos ([5](#5-transparencia-publicar-cada-mes)). |
+| Documentos de Transparencia presupuestaria y Rendición de cuentas | **Transparencia › Presupuestaria** y **Transparencia › Rendición de cuentas** | Los del diseño: fechas y tamaños inventados, sin archivo. Cada fila de ejemplo dice «Descargar» pero no baja nada hasta que elijas el archivo real ([7.2](#72-transparencia-presupuestaria-y-rendición-de-cuentas)). |
 | 10 preguntas frecuentes | **Preguntas frecuentes** | Son las del diseño. Revisa cada respuesta con las áreas ([9.5](#95-preguntas-frecuentes)). |
 | Textos y tarjetas de Institución | **Secciones › Institución** | Misión, visión y valores son los de inap.gob.gt; los textos de las tarjetas y sus líneas de abajo («6 documentos», «3 departamentos») son provisionales ([9.7](#97-páginas-de-sección-institución)). |
 | Textos y tarjetas de Formación y Fortalecimiento | **Secciones › Formación** y **Secciones › Fortalecimiento** | Los del diseño; las descripciones de las tarjetas y los conteos («4 documentos») son provisionales ([9.8](#98-páginas-de-sección-formación-y-fortalecimiento)). |
@@ -1151,7 +1221,7 @@ Para seleccionar varias noticias o eventos a la vez: marca sus casillas en la li
 ### Lo que todavía no está listo
 
 - **Multimedia:** la sección aún no existe; su pestaña en Noticias está oculta mientras su dirección esté vacía ([3.7](#37-textos-de-la-página-noticias)).
-- **Páginas de Transparencia presupuestaria y Rendición de cuentas:** aún no están diseñadas. Sus tarjetas llevan a la dirección que se ponga en Textos y ajustes.
+- **Nombres de algunos apartados de Transparencia presupuestaria** (artículo 17 Ter, c y f) y el lugar del PEI y el POA: están por confirmar con la Unidad de Información Pública. Se cambian en **Transparencia › Presupuestaria** ([7.2](#72-transparencia-presupuestaria-y-rendición-de-cuentas)).
 - **PDF de Legislación** (Decretos 12-2002, 15-98 y 6-91): sus tarjetas salen sin enlace hasta que se suban a **Medios** ([9.9](#99-páginas-de-sección-recursos-y-revista)).
 - **Páginas y documentos de Formación y Fortalecimiento** (programas, guías de Empieza aquí, servicios, instrumentos y casos): aún no existen; sus tarjetas salen sin enlace ([9.8](#98-páginas-de-sección-formación-y-fortalecimiento)).
 - **Páginas que cuelgan de Institución** (Autoridades, Marco legal y organigrama, Salud y seguridad ocupacional, las cuatro direcciones, Directorio, Trabaja con nosotros): aún no existen; sus tarjetas salen sin enlace y sus enlaces en el menú llevan a `#`.
