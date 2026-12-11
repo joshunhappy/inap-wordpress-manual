@@ -129,6 +129,10 @@ const CAPTURAS = [
   { archivo: '7-textos-y-ajustes.png', url: admin('edit.php?post_type=inap_numeral&page=inap_transparencia'), recorte: { selector: '#wpbody-content .wrap' }, maxAlto: 1000, ancho: 1100 },
   { archivo: '7-1-solicitudes.png', url: admin('edit.php?post_type=inap_solicitud'), recorte: 'pantalla' },
   { archivo: '7-1-solicitud.png', url: () => admin(`post.php?post=${id('inap_solicitud')}&action=edit`), recorte: 'pantalla' },
+  { archivo: '7-2-presupuestaria-sitio.png', url: '/transparencia/presupuestaria/', recorte: 'pantalla', vista: { width: 1440, height: 1100 } },
+  { archivo: '7-2-presupuestaria.png', url: admin('edit.php?post_type=inap_numeral&page=inap_tp_presupuestaria'), recorte: 'pantalla', vista: { width: 1440, height: 1100 }, resaltar: ['#menu-posts-inap_numeral .wp-submenu a[href$="inap_tp_presupuestaria"]', '.inap-apartado:first-of-type .inap-apartado-campos'] },
+  { archivo: '7-2-elegir-archivo.png', url: admin('edit.php?post_type=inap_numeral&page=inap_tp_presupuestaria'), recorte: { selector: '.inap-apartado:nth-of-type(7)' }, ancho: 1440, resaltar: ['.inap-apartado:nth-of-type(7) tbody tr:nth-child(2) [data-inap="elegir-archivo"]', '.inap-apartado:nth-of-type(7) [data-inap="agregar-arriba"]'] },
+  { archivo: '7-2-rendicion.png', url: admin('edit.php?post_type=inap_numeral&page=inap_tp_rendicion'), recorte: { selector: '#wpbody-content .wrap' }, maxAlto: 1100, ancho: 1100, resaltar: ['[data-inap="agregar-apartado"]', '.inap-apartado:first-of-type .inap-apartado-campos label', '.inap-apartado:first-of-type [data-inap="elegir-archivo"]'] },
 
   { archivo: '8-1-menus.png', url: () => admin(`nav-menus.php?action=edit&menu=${menu('principal')}`), recorte: 'pantalla', vista: { width: 1440, height: 1000 } },
   {
